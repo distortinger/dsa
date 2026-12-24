@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-
 #
 # @lc app=leetcode id=9 lang=python3
 #

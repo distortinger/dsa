@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/usr/bin/env python3
 #
 # @lc app=leetcode id=1 lang=python3
 #
